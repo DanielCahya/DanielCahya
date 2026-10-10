@@ -18,8 +18,8 @@ Backend Software Engineer passionate about building robust APIs and optimized we
 
 ### 💻 Featured Projects
 
-- 🎬 **[Galiwe](https://github.com/DanielCahya/MovieWebsite)** - A modern web app for discovering movies and anime, built with Laravel, Livewire, and optimized with Redis caching.
-- 🔗 **[Shorter](https://github.com/DanielCahya/url-shortener)** - A fast, URL shortener powered by a high concurrency Go backend
+- 🎬 **[Galiwe](galiwe.danielkurniawan.site)** - A modern web app for discovering movies and anime, built with Laravel, Livewire, and optimized with Redis caching.
+- 🔗 **[Shorter](shorter.danielkurniawan.site)** - A fast, URL shortener powered by a high concurrency Go backend
 
 ### 🛠️ Tech Stack
 
@@ -62,4 +62,4 @@ Backend Software Engineer passionate about building robust APIs and optimized we
 </p>
 
 ---
-<p align="center"><i>⭐️ From <a href="https://github.com/DanielCahya">DanielCahya</a></i></p>
+<p align="center"><i>⭐️ From <a href="danielkurniawan.site">DanielCahya</a></i></p>
