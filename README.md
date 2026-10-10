@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://github.com/DanielCahya">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=538&text=Hi!%20I'm%20Daniel" alt="Hi! I&#39;m Daniel" />
+  <a href="https://github.com/DanielCahya" target="_blank" rel="noopener noreferrer">
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=538&text=Hi!%20I'm%20Daniel" alt="Hi! I'm Daniel" />
   </a>
 </p>
 
@@ -8,18 +8,24 @@
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=56d4dd&center=true&vCenter=true&width=805&height=44&lines=Backend%20Software%20Engineer%20%7C%20Cloud%20%26%20API%20Development;Google%20Cloud%20Certified%20-%20Associate%20Cloud%20Engineer" alt="Typing headlines" />
 </p>
 
+<p align="center">
+  <a href="https://danielkurniawan.site" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/🌐%20Portfolio-danielkurniawan.site-22d3ee?style=for-the-badge&logoColor=white&labelColor=050810" alt="Visit Portfolio" />
+  </a>
+</p>
+
 ### About Me
 
-Backend Software Engineer passionate about building robust APIs and optimized web experiences. Working with Go, Laravel, Java, Google Cloud and Redis to deliver seamless, data driven applications.
+Backend Software Engineer passionate about building robust APIs and optimized web experiences. Working with Go, Laravel, Java, Google Cloud and Redis to deliver seamless, data-driven applications.
 
-🎓 &nbsp;B.S. in Computer Science
-🌱 &nbsp;I'm currently learning **Advanced Redis caching strategies, and Go concurrency patterns**  
-👯 &nbsp;I'm looking to collaborate on **Full stack web apps, API-heavy projects, and any open-source Laravel/Go tools**
+- 🎓 &nbsp;B.S. in Computer Science
+- 🌱 &nbsp;I'm currently learning **Advanced Redis caching strategies, and Go concurrency patterns**  
+- 👯 &nbsp;I'm looking to collaborate on **Full stack web apps, API-heavy projects, and any open-source Laravel/Go tools**
 
 ### 💻 Featured Projects
 
-- 🎬 **[Galiwe](galiwe.danielkurniawan.site)** - A modern web app for discovering movies and anime, built with Laravel, Livewire, and optimized with Redis caching.
-- 🔗 **[Shorter](shorter.danielkurniawan.site)** - A fast, URL shortener powered by a high concurrency Go backend
+- 🎬 <a href="https://galiwe.danielkurniawan.site" target="_blank" rel="noopener noreferrer"><strong>Galiwe</strong></a> - A modern web app for discovering movies and anime, built with Laravel, Livewire, and optimized with Redis caching.
+- 🔗 <a href="https://shorter.danielkurniawan.site" target="_blank" rel="noopener noreferrer"><strong>Shorter</strong></a> - A fast URL shortener powered by a high-concurrency Go backend.
 
 ### 🛠️ Tech Stack
 
@@ -45,8 +51,8 @@ Backend Software Engineer passionate about building robust APIs and optimized we
 ### 🔗 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/daniel-cahya-kurniawan/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:danielcahyakurniawan@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/daniel-cahya-kurniawan/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:danielcahyakurniawan@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ### 📊 GitHub Stats
@@ -62,4 +68,4 @@ Backend Software Engineer passionate about building robust APIs and optimized we
 </p>
 
 ---
-<p align="center"><i>⭐️ From <a href="danielkurniawan.site">DanielCahya</a></i></p>
+<p align="center"><i>⭐️ From <a href="https://danielkurniawan.site" target="_blank" rel="noopener noreferrer">DanielCahya</a></i></p>
